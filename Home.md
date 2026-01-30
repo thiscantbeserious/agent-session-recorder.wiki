@@ -2,10 +2,6 @@
 
 Welcome to the AGR (Agent Session Recorder) wiki.
 
-## Guides
-
-- [[Configuration]] - Full configuration reference
-
 ## Commands
 
 - [[record|Command-record]] - Start recording a session
